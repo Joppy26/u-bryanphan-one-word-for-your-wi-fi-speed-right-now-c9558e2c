@@ -8,7 +8,7 @@ Bounty: https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-
 
 A Python program that writes one unforgettable word for the current Wi-Fi speed, plus a brief punchy note, to `entry.txt`:
 
-> Tectonic: a continent just overtook my download.
+> Geological: my download moves in eras, not seconds.
 
 ## Run
 
